@@ -47,7 +47,7 @@ int main(int argc, char **args) {
         }
         FILE *file = fopen(file_name_buffer, "r");
         if (!file) {
-            fprintf(stderr, "Could not open file in changed files: %s\n", file_name_buffer);
+            fprintf(stderr, "Could not open file in changed files: %s. Maybe it just was deleted, so ignore this message if everything works fine.\n", file_name_buffer);
             continue;  
         } 
         
